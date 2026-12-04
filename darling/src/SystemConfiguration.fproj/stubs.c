@@ -55,6 +55,12 @@ CFStringRef SCNetworkInterfaceGetBSDName(SCNetworkInterfaceRef interface)
     return NULL;
 }
 
+CFStringRef SCNetworkInterfaceGetLocalizedDisplayName(SCNetworkInterfaceRef interface)
+{
+    STUB();
+    return NULL;
+}
+
 SCNetworkServiceRef SCNetworkServiceCopy(SCPreferencesRef prefs, CFStringRef serviceID)
 {
     STUB();
